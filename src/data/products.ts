@@ -141,6 +141,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "gold-flat-back-stud-hoop-earring-set-14-pairs",
+    title: "14 Pair Gold Plated Flat Back Stud and Hoop Earring Set",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Everyday Essential",
+    note: "Ten pairs of flat back studs (round and square CZ, hearts, butterflies, flowers, stars, trios) and four pairs of pavé and plain huggie hoops in 14K gold vacuum-plated, nickel-free brass.",
+    stylingNotes:
+      "Anchor the lobe with an 8mm or 10mm hoop, then climb the ear with graduated 2, 3 and 4mm CZ studs. Save the heart, butterfly and flower studs for the cartilage and helix, where a single motif reads as a deliberate accent.",
+    whoFor:
+      "Anyone with several piercings and sensitive ears who wants comfortable studs to sleep, shower and train in, and a ready-made gift in its own box for a teen, a sister or a friend. Also comes in silver.",
+    careTip:
+      "Screw the flat backs on until snug, rinse and pat dry after swimming, and store each pair separately so the plating and the stones are not scratched.",
+    amazonUrl: "https://link.amazon/A026ic7tR",
+    image: {
+      src: "/images/products/gold-flat-back-stud-hoop-earring-set-14-pairs/image.png",
+      alt: "Gold-tone earring set with flat back CZ, heart, butterfly, flower and star studs and four pairs of huggie hoops, shown stacked on an ear",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
