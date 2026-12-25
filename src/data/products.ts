@@ -95,6 +95,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "gold-stackable-bracelet-set",
+    title: "Non-Tarnish 14K Gold Plated Stackable Bracelet Set",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Editor's Pick",
+    note: "A ready-made wrist stack: rope chain, knot bangle, beaded bracelet, polished cuff and paperclip chain in gold-plated, nickel-free steel.",
+    stylingNotes:
+      "Wear all five for a full stack, or split them: the cuff and knot bangle alone look clean with a watch, while the rope, beaded and paperclip chains add texture at the weekend. The chains fit 6.5 to 8.5 inch wrists with their 2 inch extender.",
+    whoFor:
+      "Anyone who wants a finished bracelet stack without buying piece by piece, and an easy birthday, Mother's Day or holiday gift.",
+    careTip:
+      "The plating is made for daily wear, but it lasts longest if you take the stack off before swimming and wipe it dry with a soft cloth.",
+    amazonUrl: "https://link.amazon/A022CvLkh",
+    image: {
+      src: "/images/products/gold-stackable-bracelet-set/image.png",
+      alt: "Five gold bracelets: rope chain, knot bangle, beaded bracelet, cuff and paperclip chain",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "freshwater-pearl-stud-earrings",
     title: "Freshwater Pearl Stud Earrings",
     category: "everyday-jewelry",
