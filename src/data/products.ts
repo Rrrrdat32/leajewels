@@ -35,20 +35,24 @@ const search = (q: string) => `https://www.amazon.com/s?k=${encodeURIComponent(q
 export const products: Product[] = [
   {
     slug: "gold-vermeil-paperclip-chain-necklace",
-    title: "Gold Vermeil Paperclip Chain Necklace",
+    title: "OAK & LUNA Gold Vermeil Paperclip Chain Necklace with Lab-Grown Diamond",
     category: "everyday-jewelry",
-    secondaryCategories: ["gifts-under-100"],
-    priceTier: "Under $50",
+    priceTier: "$100+",
     badge: "Editor's Pick",
-    note: "A modern link with an heirloom feel. Wear it alone or as the anchor of a layered stack.",
+    note: "A dainty paperclip link chain in 18K gold vermeil over sterling silver, finished with a single 0.1 ct lab-grown diamond (D-F colour, VS-SI clarity) in a three-prong setting.",
     stylingNotes:
-      "A 16 to 18 inch length sits at the collarbone and suits open necklines. To layer, pair it with a finer cable chain about two inches shorter so each line reads clearly.",
-    whoFor: "Someone who wears one necklace every day and wants it to feel considered rather than trend-led.",
+      "The single diamond drop is quiet enough for every day and polished enough for evenings. Choose 16 inches to sit at the collarbone, or 18 and 20 inches for layering beneath a finer chain. Each length has a 2 inch extender, so it moves easily between open and crew necklines.",
+    whoFor:
+      "Someone who wants a real diamond and solid sterling silver in an everyday necklace, and a meaningful birthday or anniversary gift. It also comes in plain sterling silver.",
     careTip:
-      "Vermeil is gold over sterling silver: take it off before swimming or showering and wipe it with a soft cloth after wear.",
-    amazonUrl: search("gold vermeil paperclip chain necklace"),
+      "Vermeil is a thick gold layer over sterling silver: take it off before swimming, showering or applying perfume, store it flat in a pouch and polish the chain and stone with a soft cloth.",
+    amazonUrl: "https://link.amazon/B0afNDPJA",
+    image: {
+      src: "/images/products/gold-vermeil-paperclip-chain-necklace/image.png",
+      alt: "OAK & LUNA gold vermeil paperclip link chain necklace with a single lab-grown diamond pendant",
+    },
     featured: true,
-    addedAt: "2026-12-20",
+    addedAt: "2026-12-25",
   },
   {
     slug: "layered-gold-necklace-set",
