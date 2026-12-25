@@ -51,6 +51,27 @@ export const products: Product[] = [
     addedAt: "2026-12-20",
   },
   {
+    slug: "layered-gold-necklace-set",
+    title: "Layered 14K Gold Plated Necklace Set with Crystal Pendant, 3 Pieces",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "A finished layered look: Cuban choker, fine dot chain and a long chain with a single sparkling crystal, plated in 14K gold.",
+    stylingNotes:
+      "The three lengths are made to sit apart: the 15 inch Cuban choker high on the neck, the 16.5 inch dot chain below it and the 18.5 inch pendant at the collarbone. Each has a 2 inch extender, and the pendant alone is a quiet everyday piece.",
+    whoFor:
+      "Anyone who loves the layered-necklace look but not untangling three separate chains. Also comes in silver, rose gold and birthstone versions for a personal gift.",
+    careTip:
+      "Fasten the chains one at a time and lay the set flat after wear so the layers do not knot; a soft cloth keeps the crystal bright.",
+    amazonUrl: "https://link.amazon/A0eUpub8L",
+    image: {
+      src: "/images/products/layered-gold-necklace-set/image.png",
+      alt: "Three layered gold necklaces worn together: Cuban choker, dot chain and crystal pendant",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "hypoallergenic-gold-stud-huggie-earring-set",
     title: "Hypoallergenic 14K Gold Plated Stud & Huggie Hoop Earring Set",
     category: "everyday-jewelry",
