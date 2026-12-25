@@ -25,7 +25,5 @@ export const AMAZON_DISCLOSURE =
 export const mainNav = [
   { href: "/category/everyday-jewelry", label: "Jewelry" },
   { href: "/category/gifts-under-100", label: "Gifts" },
-  { href: "/category/organizers-travel", label: "Organizers" },
-  { href: "/category/care-storage", label: "Care" },
   { href: "/guides", label: "Guides" },
 ];
