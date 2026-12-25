@@ -1,0 +1,312 @@
+import type { CategorySlug } from "./categories";
+import { isValidAffiliateUrl } from "@/lib/affiliate";
+
+export type PriceTier = "Under $25" | "Under $50" | "Under $100" | "$100+";
+export type Badge = "Editor's Pick" | "Gift Idea" | "Everyday Essential" | "Travel Pick";
+
+export interface Product {
+  slug: string;
+  title: string;
+  category: CategorySlug;
+  /** Extra categories the product also appears in (filters and category pages). */
+  secondaryCategories?: CategorySlug[];
+  /** Approximate tier only. Never show a fixed Amazon price on the site. */
+  priceTier: PriceTier;
+  badge?: Badge;
+  /** One or two sentence editorial note shown on cards. */
+  note: string;
+  stylingNotes: string;
+  whoFor: string;
+  careTip: string;
+  /**
+   * Paste the SiteStripe link here (https://www.amazon.com/... or https://amzn.to/...).
+   * The starter links below are Amazon searches: replace each with the exact product link.
+   */
+  amazonUrl: string;
+  /** Optional image (for example a SiteStripe image URL or a file in /public/images/products). */
+  image?: { src: string; alt: string };
+  featured?: boolean;
+  /** ISO date, used by the "Newest" sort. */
+  addedAt: string;
+}
+
+const search = (q: string) => `https://www.amazon.com/s?k=${encodeURIComponent(q).replace(/%20/g, "+")}`;
+
+export const products: Product[] = [
+  {
+    slug: "gold-vermeil-paperclip-chain-necklace",
+    title: "Gold Vermeil Paperclip Chain Necklace",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Editor's Pick",
+    note: "A modern link with an heirloom feel. Wear it alone or as the anchor of a layered stack.",
+    stylingNotes:
+      "A 16 to 18 inch length sits at the collarbone and suits open necklines. To layer, pair it with a finer cable chain about two inches shorter so each line reads clearly.",
+    whoFor: "Someone who wears one necklace every day and wants it to feel considered rather than trend-led.",
+    careTip:
+      "Vermeil is gold over sterling silver: take it off before swimming or showering and wipe it with a soft cloth after wear.",
+    amazonUrl: search("gold vermeil paperclip chain necklace"),
+    featured: true,
+    addedAt: "2026-12-20",
+  },
+  {
+    slug: "small-gold-huggie-hoops",
+    title: "Small Gold Huggie Hoop Earrings",
+    category: "everyday-jewelry",
+    priceTier: "Under $50",
+    badge: "Everyday Essential",
+    note: "Close-fitting hoops that hug the lobe: polished enough for evening, easy enough to sleep in.",
+    stylingNotes:
+      "Wear a single pair for a clean look, or add a stud above for a quiet curated ear. Thicker huggies read bolder; thin ones disappear into the everyday.",
+    whoFor: "Anyone who wants one pair of earrings that never needs to come out.",
+    careTip: "Clean the hinge gently with a soft brush and mild soapy water; dry fully before storing.",
+    amazonUrl: search("small gold huggie hoop earrings"),
+    featured: true,
+    addedAt: "2026-12-19",
+  },
+  {
+    slug: "freshwater-pearl-stud-earrings",
+    title: "Freshwater Pearl Stud Earrings",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "The quiet classic. A soft lustre that flatters every skin tone and every age.",
+    stylingNotes:
+      "Small pearls of 6 to 7 mm feel modern and work daily; larger sizes lean formal. Pair with a fine gold chain or a crisp white shirt.",
+    whoFor: "A first piece of real-feeling jewelry, a graduation or a bridesmaid gift.",
+    careTip:
+      "Pearls are soft and porous: put them on last, after perfume and lotion, and wipe with a damp cloth. Never use an ultrasonic cleaner.",
+    amazonUrl: search("freshwater pearl stud earrings"),
+    featured: true,
+    addedAt: "2026-12-18",
+  },
+  {
+    slug: "slim-tennis-bracelet",
+    title: "Slim Tennis Bracelet",
+    category: "everyday-jewelry",
+    priceTier: "Under $100",
+    badge: "Editor's Pick",
+    note: "A fine line of light at the wrist that works with a watch, a cuff or nothing at all.",
+    stylingNotes:
+      "Choose a slim setting for daily wear and stack it beside a watch. Measure your wrist and add about half an inch for a comfortable fit.",
+    whoFor: "Someone who loves a little sparkle but prefers it understated.",
+    careTip: "Check the clasp now and then, and store it flat so the links do not kink.",
+    amazonUrl: search("slim tennis bracelet"),
+    addedAt: "2026-12-16",
+  },
+  {
+    slug: "fine-stackable-rings-set",
+    title: "Fine Stackable Rings Set",
+    category: "everyday-jewelry",
+    priceTier: "Under $25",
+    note: "Thin bands to wear together or apart, an easy way to try a stack before investing.",
+    stylingNotes:
+      "Mix textures (plain, twisted, beaded) on one finger, or spread single bands across two. Leave one finger bare so the stack breathes.",
+    whoFor: "Someone exploring ring stacking or wanting a playful everyday option.",
+    careTip: "Remove rings before washing up or using hand sanitizer to keep the finish bright.",
+    amazonUrl: search("dainty stackable rings set"),
+    addedAt: "2026-12-14",
+  },
+  {
+    slug: "dainty-initial-pendant-necklace",
+    title: "Dainty Initial Pendant Necklace",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "Personal without being loud. A single letter on a fine chain is a gift that gets worn.",
+    stylingNotes:
+      "Pick a small, clean letterform that sits close to the neck. It layers beautifully over a longer paperclip or rope chain.",
+    whoFor: "Birthdays, new mothers (with a child's initial) and best friends.",
+    careTip: "Fasten the clasp before storing so the fine chain does not tangle.",
+    amazonUrl: search("dainty gold initial necklace"),
+    featured: true,
+    addedAt: "2026-12-21",
+  },
+  {
+    slug: "birthstone-solitaire-pendant",
+    title: "Birthstone Solitaire Pendant",
+    category: "gifts-under-100",
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "A single colour stone, chosen for their birth month, feels thoughtful from the first glance.",
+    stylingNotes: "Small solitaires look most refined on a fine chain at 16 inches, worn alone.",
+    whoFor: "Birthdays and milestones when you want something personal but timeless.",
+    careTip: "Wipe stones with a soft damp cloth; check the listing for any treated or delicate stones.",
+    amazonUrl: search("birthstone solitaire pendant necklace"),
+    addedAt: "2026-12-17",
+  },
+  {
+    slug: "engravable-bar-necklace",
+    title: "Engravable Bar Necklace",
+    category: "gifts-under-100",
+    priceTier: "Under $50",
+    note: "A slim bar with room for a name, a date or coordinates that mean something.",
+    stylingNotes: "Keep the engraving short for the cleanest look; horizontal bars suit most necklines.",
+    whoFor: "Anniversaries, weddings and anyone who treasures a meaningful date.",
+    careTip: "Polish gently with a cloth and avoid abrasive pastes that can soften the engraving.",
+    amazonUrl: search("engravable bar necklace"),
+    addedAt: "2026-12-12",
+  },
+  {
+    slug: "sterling-silver-charm-bracelet",
+    title: "Sterling Silver Charm Bracelet",
+    category: "gifts-under-100",
+    priceTier: "Under $100",
+    note: "A bracelet that grows with every occasion, the start of a story worth adding to.",
+    stylingNotes: "Begin with one or two charms and add more over the years; keep it as the only bracelet on that wrist.",
+    whoFor: "Milestone birthdays, graduations and long-distance friends.",
+    careTip: "Sterling silver tarnishes in air: store it in a closed pouch with an anti-tarnish strip.",
+    amazonUrl: search("sterling silver charm bracelet"),
+    addedAt: "2026-12-10",
+  },
+  {
+    slug: "compact-velvet-travel-jewelry-case",
+    title: "Compact Velvet Travel Jewelry Case",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Travel Pick",
+    note: "Rings, studs and two chains in a case the size of your palm. Nothing tangles in transit.",
+    stylingNotes: "Look for ring rolls, a stud panel and hooks for necklaces; a zip closure is safer than a snap.",
+    whoFor: "Frequent travellers and anyone who packs jewelry in a sock (please stop).",
+    careTip: "Air the case after trips and keep it dry so silver pieces do not tarnish inside.",
+    amazonUrl: search("small velvet travel jewelry case"),
+    featured: true,
+    addedAt: "2026-12-15",
+  },
+  {
+    slug: "stackable-lined-jewelry-trays",
+    title: "Stackable Lined Jewelry Trays",
+    category: "organizers-travel",
+    priceTier: "Under $50",
+    badge: "Editor's Pick",
+    note: "Soft-lined trays that turn a drawer into a calm, edited jewelry wardrobe.",
+    stylingNotes: "Measure your drawer first; mix ring, earring and open trays so every piece has its place.",
+    whoFor: "A growing collection that has outgrown a single box.",
+    careTip: "Lift the lining out and brush away dust every few months.",
+    amazonUrl: search("stackable velvet jewelry trays drawer"),
+    addedAt: "2026-12-13",
+  },
+  {
+    slug: "hanging-jewelry-organizer",
+    title: "Hanging Jewelry Organizer",
+    category: "organizers-travel",
+    priceTier: "Under $25",
+    note: "Clear pockets and hooks that keep everything visible on the back of a door or in a wardrobe.",
+    stylingNotes: "Hang necklaces on the hooks at full length and use pockets for pairs of earrings.",
+    whoFor: "Small spaces and anyone who forgets what they own when it is out of sight.",
+    careTip: "Keep it away from steamy bathrooms; humidity speeds up tarnish.",
+    amazonUrl: search("hanging jewelry organizer"),
+    addedAt: "2026-12-08",
+  },
+  {
+    slug: "mirrored-jewelry-cabinet",
+    title: "Mirrored Jewelry Cabinet",
+    category: "organizers-travel",
+    priceTier: "$100+",
+    note: "A full-length mirror that opens to reveal a lined, lockable jewelry wardrobe.",
+    stylingNotes: "Wall-mounted versions save floor space; check the depth and the number of necklace hooks.",
+    whoFor: "Serious collections and dressing rooms.",
+    careTip: "Add anti-tarnish strips to the drawers if you store silver inside.",
+    amazonUrl: search("mirrored jewelry cabinet armoire"),
+    addedAt: "2026-12-05",
+  },
+  {
+    slug: "jewelry-polishing-cloth",
+    title: "Jewelry Polishing Cloth",
+    category: "care-storage",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Everyday Essential",
+    note: "The simplest care ritual there is: a few strokes and gold and silver look new again.",
+    stylingNotes: "Keep one in your travel case and one by the dresser; tuck one into any jewelry gift.",
+    whoFor: "Everyone who owns jewelry.",
+    careTip: "Do not wash treated polishing cloths; use them until they turn dark, then replace.",
+    amazonUrl: search("jewelry polishing cloth"),
+    featured: true,
+    addedAt: "2026-12-19",
+  },
+  {
+    slug: "ultrasonic-jewelry-cleaner",
+    title: "Ultrasonic Jewelry Cleaner",
+    category: "care-storage",
+    priceTier: "Under $100",
+    badge: "Editor's Pick",
+    note: "Lifts the grime from settings and chains that a cloth cannot reach.",
+    stylingNotes: "Best for solid gold, platinum and hard stones like diamonds and sapphires.",
+    whoFor: "Anyone with rings and chains worn every day.",
+    careTip:
+      "Never use it for pearls, opals, emeralds, turquoise, glued or plated pieces, or treated stones.",
+    amazonUrl: search("ultrasonic jewelry cleaner"),
+    addedAt: "2026-12-11",
+  },
+  {
+    slug: "anti-tarnish-strips",
+    title: "Anti-Tarnish Strips",
+    category: "care-storage",
+    priceTier: "Under $25",
+    note: "Small strips that absorb the sulphur in the air that turns silver dark.",
+    stylingNotes: "Drop one into each box, pouch or travel case that holds silver.",
+    whoFor: "Sterling silver lovers and anyone storing pieces for a season.",
+    careTip: "Replace them as the packet directs, usually every few months.",
+    amazonUrl: search("anti tarnish strips jewelry"),
+    addedAt: "2026-12-09",
+  },
+  {
+    slug: "gentle-jewelry-cleaning-solution",
+    title: "Gentle Jewelry Cleaning Solution",
+    category: "care-storage",
+    priceTier: "Under $25",
+    note: "A ready-made cleaner with a soft brush for a deeper clean at home.",
+    stylingNotes: "Use it every few weeks for rings and bracelets that see daily wear.",
+    whoFor: "Anyone who prefers a ready-to-use kit to a bowl of soapy water.",
+    careTip: "Check the label for which metals and stones it suits, and rinse well afterwards.",
+    amazonUrl: search("gentle jewelry cleaner solution"),
+    addedAt: "2026-12-07",
+  },
+  {
+    slug: "reusable-ring-sizer-tool",
+    title: "Reusable Ring Sizer Tool",
+    category: "editorial-guides",
+    priceTier: "Under $25",
+    badge: "Editor's Pick",
+    note: "The most reliable way to find a ring size at home, before you buy.",
+    stylingNotes: "Slide it on like a ring and make sure it passes the knuckle with slight resistance.",
+    whoFor: "Anyone buying a ring online, for themselves or as a gift.",
+    careTip: "Measure at the end of the day, at room temperature, for the truest size.",
+    amazonUrl: search("reusable ring sizer tool"),
+    featured: true,
+    addedAt: "2026-12-18",
+  },
+  {
+    slug: "jewelers-loupe-10x",
+    title: "10x Jeweler's Loupe",
+    category: "editorial-guides",
+    priceTier: "Under $25",
+    note: "See hallmarks, settings and stone details the way a jeweler does.",
+    stylingNotes: "Hold it close to your eye and bring the piece towards it until it is in focus.",
+    whoFor: "Curious collectors and anyone checking a stamp such as 925 or 14K.",
+    careTip: "Keep the lens in its case and clean it with a lens cloth only.",
+    amazonUrl: search("10x jewelers loupe"),
+    addedAt: "2026-12-06",
+  },
+];
+
+// Build-time guard: every product must use an allowed Amazon link.
+const invalid = products.filter((p) => !isValidAffiliateUrl(p.amazonUrl));
+if (invalid.length) {
+  throw new Error(
+    `Invalid Amazon affiliate URL for: ${invalid.map((p) => p.slug).join(", ")}. Use https://www.amazon.com/... or https://amzn.to/... links.`,
+  );
+}
+
+export function getProduct(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug);
+}
+
+export function productsInCategory(slug: CategorySlug): Product[] {
+  return products.filter((p) => p.category === slug || p.secondaryCategories?.includes(slug));
+}
