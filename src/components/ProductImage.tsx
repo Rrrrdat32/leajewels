@@ -16,7 +16,7 @@ export function ProductImage({
 }) {
   const category = getCategory(product.category);
   return (
-    <div className={`relative aspect-[4/5] overflow-hidden bg-cream-deep ${className}`}>
+    <div className={`relative aspect-[4/5] overflow-hidden ${product.image ? "bg-white" : "bg-cream-deep"} ${className}`}>
       {product.image ? (
         <Image
           src={product.image.src}
@@ -24,7 +24,7 @@ export function ProductImage({
           fill
           sizes={sizes}
           priority={priority}
-          className="object-cover"
+          className="object-contain p-6"
         />
       ) : (
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-[radial-gradient(circle_at_30%_20%,#FFFFFF_0%,#F5EFE6_45%,#EAE0D1_100%)]">
