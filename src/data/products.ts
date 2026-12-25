@@ -234,6 +234,28 @@ const allProducts: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "linglingo-travel-jewelry-binder-organizer",
+    title: "LingLingo Travel Jewelry Binder Organizer with 24 Clear Zip Pouches",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Travel Pick",
+    travel: true,
+    note: "A zip-around case, about 9 x 7.25 x 3 inches, in water-resistant nylon with a carry handle, holding six removable velvet-backed binder pages: 24 clear zip pouches in all, roomy enough for hoops, chains, bracelets and a watch.",
+    stylingNotes:
+      "Give each page a job: one for earrings, one for rings, one for necklaces laid flat so they cannot tangle, and one for the week's outfits, packed by day. Because the pages are loose-leaf you can reorder them, lift one out for an overnight bag, or add more as the collection grows.",
+    whoFor:
+      "Anyone who travels with more than a few pieces, for a week away, a wedding or a business trip, and a thoughtful gift for someone whose collection has outgrown a small case. Also comes in black and pink.",
+    careTip:
+      "Make sure every piece is clean and dry before it goes in, put one piece or one pair per pouch so nothing rubs, and wipe the clear pockets with a soft dry cloth.",
+    amazonUrl: "https://link.amazon/B09aLqhNu",
+    image: {
+      src: "/images/products/linglingo-travel-jewelry-binder-organizer/image.png",
+      alt: "Beige zip jewelry case open to show binder pages of clear zip pouches holding necklaces, bracelets, pearls and a watch, with the closed case and spare pages",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
