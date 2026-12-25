@@ -19,7 +19,7 @@ export interface Product {
   whoFor: string;
   careTip: string;
   /**
-   * Paste the SiteStripe link here (https://www.amazon.com/... or https://amzn.to/...).
+   * Paste the SiteStripe link here (https://www.amazon.com/..., https://amzn.to/... or https://link.amazon/...).
    * The starter links below are Amazon searches: replace each with the exact product link.
    */
   amazonUrl: string;
@@ -51,20 +51,28 @@ export const products: Product[] = [
     addedAt: "2026-12-20",
   },
   {
-    slug: "small-gold-huggie-hoops",
-    title: "Small Gold Huggie Hoop Earrings",
+    slug: "hypoallergenic-gold-stud-huggie-earring-set",
+    title: "Hypoallergenic 14K Gold Plated Stud & Huggie Hoop Earring Set",
     category: "everyday-jewelry",
-    priceTier: "Under $50",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
     badge: "Everyday Essential",
-    note: "Close-fitting hoops that hug the lobe: polished enough for evening, easy enough to sleep in.",
+    note: "Huggie hoops and flat-back studs in 14K gold-plated 316L surgical steel, nickel- and lead-free for sensitive ears.",
     stylingNotes:
-      "Wear a single pair for a clean look, or add a stud above for a quiet curated ear. Thicker huggies read bolder; thin ones disappear into the everyday.",
-    whoFor: "Anyone who wants one pair of earrings that never needs to come out.",
-    careTip: "Clean the hinge gently with a soft brush and mild soapy water; dry fully before storing.",
-    amazonUrl: search("small gold huggie hoop earrings"),
+      "Start with a plain huggie in the first hole and a small ball or heart stud above it, then bring in the crystal hoops and flower studs for evenings. The flat, screw-on backs make the studs a natural fit for cartilage and second piercings.",
+    whoFor:
+      "Anyone with sensitive ears who wants a full everyday ear stack in one box, or an easy gift for someone building a curated ear.",
+    careTip:
+      "Plating lasts longest kept dry: take them off before swimming or the gym, wipe with a soft cloth, and store each pair apart so the crystals do not scratch the gold.",
+    amazonUrl: "https://link.amazon/B04RJ6yac",
+    image: {
+      src: "/images/products/gold-stud-huggie-earring-set/image.png",
+      alt: "Set of gold-plated huggie hoop earrings and flat-back stud earrings",
+    },
     featured: true,
-    addedAt: "2026-12-19",
+    addedAt: "2026-12-25",
   },
+
   {
     slug: "freshwater-pearl-stud-earrings",
     title: "Freshwater Pearl Stud Earrings",
