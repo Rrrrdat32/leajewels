@@ -7,9 +7,14 @@ export const site = {
   tagline: "Quietly luxurious jewelry & gifts, edited.",
   description:
     "LEA is a curated editorial guide to everyday fine-feeling jewelry, thoughtful gifts under $100, elegant organizers and the care essentials that keep it all beautiful.",
+  // Production always uses the custom domain; previews use their own Vercel URL.
   url:
     process.env.NEXT_PUBLIC_SITE_URL ||
-    (vercelHost ? `https://${vercelHost}` : "http://localhost:3000"),
+    (process.env.VERCEL_ENV === "production"
+      ? "https://www.leajewels.com"
+      : vercelHost
+        ? `https://${vercelHost}`
+        : "http://localhost:3000"),
   group: { name: "Ofaba", domain: "Ofaba.com", url: "https://ofaba.com" },
   logos: {
     useImages: process.env.NEXT_PUBLIC_USE_IMAGE_LOGO === "true",
