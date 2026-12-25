@@ -43,6 +43,7 @@ export function ProductGrid({
     let result = products.filter(
       (p) =>
         active === "all" ||
+        (active === "travel" && p.travel) ||
         p.category === active ||
         (p.secondaryCategories as string[] | undefined)?.includes(active),
     );
