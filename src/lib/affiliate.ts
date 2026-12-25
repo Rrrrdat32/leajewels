@@ -9,6 +9,7 @@ const ALLOWED_HOSTS = new Set([
   "www.amazon.com",
   "smile.amazon.com",
   "amzn.to",
+  "link.amazon",
 ]);
 
 export const AFFILIATE_REL = "nofollow sponsored noopener noreferrer";
@@ -27,7 +28,7 @@ export function buildAffiliateUrl(url: string): string | null {
   if (!isValidAffiliateUrl(url)) return null;
   const u = new URL(url);
   const tag = (process.env.NEXT_PUBLIC_AMAZON_TAG || "").trim();
-  if (tag && u.hostname.toLowerCase() !== "amzn.to" && !u.searchParams.has("tag")) {
+  if (tag && !["amzn.to", "link.amazon"].includes(u.hostname.toLowerCase()) && !u.searchParams.has("tag")) {
     u.searchParams.set("tag", tag);
   }
   return u.toString();
