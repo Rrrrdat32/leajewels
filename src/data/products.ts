@@ -300,6 +300,10 @@ export const products: Product[] = [
     careTip:
       "Take it off before washing hands, applying lotion or perfume, and store it in its box. Polish the crystal gently with a soft, dry cloth to keep it brilliant.",
     amazonUrl: "https://link.amazon/B01VAvcIx",
+    image: {
+      src: "/images/products/swarovski-una-angelic-bracelet/image-4.png",
+      alt: "Swarovski Una Angelic bracelet with a clear round crystal in a pavé halo on a fine silver-tone slider chain",
+    },
     addedAt: "2026-12-25",
   },
   {
@@ -317,6 +321,10 @@ export const products: Product[] = [
     careTip:
       "Keep it away from water, lotions and perfume, store it flat in a pouch so the links do not tangle, and wipe it with a soft cloth after wearing.",
     amazonUrl: "https://link.amazon/B05jYjYB8",
+    image: {
+      src: "/images/products/swarovski-remix-gold-crystal-strand-bracelet/image-3.png",
+      alt: "Swarovski Remix gold-tone chain bracelet with round white crystals set at intervals",
+    },
     addedAt: "2026-12-25",
   },
   {
