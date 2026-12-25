@@ -223,6 +223,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "anne-klein-black-diamond-bangle-watch-set",
+    title: "Anne Klein Lab-Grown Diamond Bangle Watch and Bracelet Set",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $50",
+    badge: "Editor's Pick",
+    note: "A glossy black dial with lab-grown diamond markers on a slim gold-tone bangle, boxed with three matching bracelets in gold and black.",
+    stylingNotes:
+      "Black and gold is the most graphic way to wear a watch: stack the enamel bangle and curb chain on the same wrist for a bold evening look, or wear the watch with just the slim disc bangle by day. The domed crystal and slim case keep it light.",
+    whoFor:
+      "Someone whose style leans modern and monochrome, and a thoughtful gift for anyone who likes the idea of conflict-free lab-grown diamonds.",
+    careTip:
+      "Keep the watch away from water, store the enamel bangle apart from the chain to avoid chips, and wipe the black dial with a microfiber cloth to clear fingerprints.",
+    amazonUrl: "https://link.amazon/A09GE1ste",
+    image: {
+      src: "/images/products/anne-klein-black-diamond-bangle-watch-set/image.png",
+      alt: "Anne Klein gold-tone bangle watch with black diamond-marker dial and three gold and black bracelets",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "dainty-initial-pendant-necklace",
     title: "Dainty Initial Pendant Necklace",
     category: "gifts-under-100",
