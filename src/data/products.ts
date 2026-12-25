@@ -74,6 +74,27 @@ export const products: Product[] = [
   },
 
   {
+    slug: "stud-huggie-hoop-earring-stack-set",
+    title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "Ten pairs in one gift box: six graduated crystal studs, two plain huggies and two pavé hoops in stainless steel, made for sensitive ears.",
+    stylingNotes:
+      "Build the stack by size: the largest stud or a pavé hoop in the lobe, then smaller studs climbing the ear toward the helix. The 8 to 12 mm hoops open and close easily, so you can swap the look day to day. Available in gold or silver tone.",
+    whoFor:
+      "Someone with several piercings who wants a matching stack, or a ready-boxed gift for graduations, birthdays and the holidays.",
+    careTip:
+      "Wipe the crystals with a dry, soft cloth to keep their sparkle, keep the set away from perfume and water, and return each pair to its slot in the box after wear.",
+    amazonUrl: "https://link.amazon/A069xKTJy",
+    image: {
+      src: "/images/products/stud-huggie-stack-set-10-pairs/image.png",
+      alt: "Ten pairs of gold-tone earrings: plain and pavé huggie hoops with graduated crystal studs",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "freshwater-pearl-stud-earrings",
     title: "Freshwater Pearl Stud Earrings",
     category: "everyday-jewelry",
