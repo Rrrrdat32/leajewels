@@ -28,6 +28,39 @@ const curate = [
   },
 ];
 
+const shopEdits = [
+  {
+    title: "Gifts for Women Under $100",
+    text: "Considered gifts that feel far more special than their price.",
+    href: "https://link.amazon/B0dNGEPmP",
+    art: "gifts-under-100",
+  },
+  {
+    title: "Baby Jewelry Under $100",
+    text: "Tiny, gentle keepsakes for first birthdays, christenings and new arrivals.",
+    href: "https://link.amazon/B0fReEPp3",
+    art: "everyday-jewelry",
+  },
+  {
+    title: "Girls' Jewelry Under $100",
+    text: "Sweet, wearable pieces for little girls and teens, sized just right.",
+    href: "https://link.amazon/B00Ebux3x",
+    art: "care-storage",
+  },
+  {
+    title: "Christmas Jewelry Under $100",
+    text: "Festive picks to wrap and place under the tree this season.",
+    href: "https://link.amazon/B05gycujz",
+    art: "organizers-travel",
+  },
+  {
+    title: "Wedding Jewelry",
+    text: "Bridal sparkle for the big day, the bridal party and the vows that follow.",
+    href: "https://link.amazon/B082C9rJP",
+    art: "editorial-guides",
+  },
+];
+
 export default function HomePage() {
   const featured = products.find((p) => p.featured);
   return (
@@ -95,20 +128,22 @@ export default function HomePage() {
             <SectionHeading kicker="Shop by category" title="Five edits, one point of view" />
           </Reveal>
           <div className="mt-12 grid gap-px bg-ink/5 sm:grid-cols-2 lg:grid-cols-5">
-            {categories.map((c, i) => (
-              <Reveal key={c.slug} delay={i * 0.06}>
-                <Link
-                  href={`/category/${c.slug}`}
+            {shopEdits.map((c, i) => (
+              <Reveal key={c.href} delay={i * 0.06}>
+                <a
+                  href={c.href}
+                  target="_blank"
+                  rel="nofollow sponsored noopener noreferrer"
                   className="group flex h-full flex-col bg-white p-7 transition-colors duration-500 hover:bg-cream"
                 >
                   <span className="text-[10px] tracking-[0.3em] text-ink/35">0{i + 1}</span>
-                  <CategoryArt slug={c.slug} className="mt-6 h-12 w-12 text-gold transition-transform duration-500 motion-safe:group-hover:-translate-y-1" />
-                  <h3 className="mt-6 font-serif text-2xl leading-tight text-ink">{c.name}</h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/55">{c.description}</p>
+                  <CategoryArt slug={c.art} className="mt-6 h-12 w-12 text-gold transition-transform duration-500 motion-safe:group-hover:-translate-y-1" />
+                  <h3 className="mt-6 font-serif text-2xl leading-tight text-ink">{c.title}</h3>
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/55">{c.text}</p>
                   <span className="mt-6 inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] text-gold-dark">
-                    Explore <ArrowRight className="h-3 w-3" />
+                    Shop on Amazon <ArrowRight className="h-3 w-3" />
                   </span>
-                </Link>
+                </a>
               </Reveal>
             ))}
           </div>
