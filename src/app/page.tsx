@@ -6,7 +6,6 @@ import { ProductGrid } from "@/components/ProductGrid";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CategoryArt } from "@/components/CategoryArt";
-import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { Disclosure } from "@/components/Disclosure";
 import { ArrowRight } from "@/components/Icons";
 
@@ -185,15 +184,6 @@ export default function HomePage() {
               </Link>
             </Reveal>
           ))}
-        </div>
-      </section>
-
-      {/* Newsletter */}
-      <section className="border-t border-ink/5 bg-cream-deep">
-        <div className="mx-auto max-w-site px-5 py-24 lg:px-8">
-          <Reveal>
-            <NewsletterSignup />
-          </Reveal>
         </div>
       </section>
     </>
