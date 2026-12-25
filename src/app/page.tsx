@@ -114,7 +114,12 @@ export default function HomePage() {
           <div className="mt-12">
             <ProductGrid
               products={products}
-              tabs={categories.map((c) => ({ slug: c.slug, label: c.shortName }))}
+              tabs={[
+                ...categories
+                  .filter((c) => c.slug === "everyday-jewelry" || c.slug === "gifts-under-100")
+                  .map((c) => ({ slug: c.slug, label: c.shortName })),
+                { slug: "travel", label: "Travel Jewels" },
+              ]}
             />
           </div>
           <Disclosure className="mt-10" />
