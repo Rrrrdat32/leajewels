@@ -175,7 +175,7 @@ export const guides: Guide[] = [
     ],
     relatedProducts: [
       "gold-vermeil-paperclip-chain-necklace",
-      "small-gold-huggie-hoops",
+      "hypoallergenic-gold-stud-huggie-earring-set",
       "slim-tennis-bracelet",
       "jewelers-loupe-10x",
     ],
