@@ -265,6 +265,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "time100-rectangle-bracelet-watch-set",
+    title: "TIME100 Rectangle Bracelet Watch Set with Crystal Bangles",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $50",
+    badge: "Editor's Pick",
+    note: "A vintage-inspired rectangle watch with a deep green glossy dial and Roman numerals on a gold-tone link bracelet, boxed with three matching bangles.",
+    stylingNotes:
+      "The rectangle case is the quiet-luxury shape of the moment. Pair it with the polished bangle for a clean stack, or add the crystal bar and evil-eye bracelets when you want a little sparkle. Green and gold look rich with cream knits, denim or black.",
+    whoFor:
+      "Someone who prefers a vintage, heirloom-looking watch over a sporty one, and a ready-made gift set for birthdays, holidays or Mother's Day.",
+    careTip:
+      "It is water resistant to 30 m, so splashes are fine but take it off for swimming and showers. Store the bracelets apart so the crystals do not scratch the polished bangle.",
+    amazonUrl: "https://link.amazon/A08ux1c87",
+    image: {
+      src: "/images/products/time100-rectangle-bracelet-watch-set/image.png",
+      alt: "TIME100 gold-tone rectangle watch with green Roman numeral dial beside a gold bangle, a crystal bar bracelet and an evil-eye bracelet",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "dainty-initial-pendant-necklace",
     title: "Dainty Initial Pendant Necklace",
     category: "gifts-under-100",
