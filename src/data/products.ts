@@ -32,7 +32,7 @@ export interface Product {
 
 const search = (q: string) => `https://www.amazon.com/s?k=${encodeURIComponent(q).replace(/%20/g, "+")}`;
 
-export const products: Product[] = [
+const allProducts: Product[] = [
   {
     slug: "gold-vermeil-paperclip-chain-necklace",
     title: "OAK & LUNA Gold Vermeil Paperclip Chain Necklace with Lab-Grown Diamond",
@@ -642,6 +642,9 @@ export const products: Product[] = [
     addedAt: "2026-12-06",
   },
 ];
+
+// Only pieces with a real product photo are shown on the site.
+export const products: Product[] = allProducts.filter((p) => Boolean(p.image));
 
 // Build-time guard: every product must use an allowed Amazon link.
 const invalid = products.filter((p) => !isValidAffiliateUrl(p.amazonUrl));
