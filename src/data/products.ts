@@ -212,6 +212,28 @@ const allProducts: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "zprow-velvet-travel-jewelry-case-mirror",
+    title: "ZPROW Plush Velvet Mini Travel Jewelry Case with Mirror",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Travel Pick",
+    travel: true,
+    note: "A palm-sized zip case, about 10 x 10 x 5 cm, in plush velvet with a soft lining: earring slots and a mirror in the lid, ring rolls and removable dividers below. Shown here in emerald green; several colours are available.",
+    stylingNotes:
+      "Pack the week's edit in it: studs and drops along the lid, rings in the rolls, a fine chain and a bracelet in the compartments. Take the dividers out when you want room for statement earrings or a watch. Small enough for a handbag or a gym bag, and pretty enough to leave out on a dresser.",
+    whoFor:
+      "Anyone who travels with a few favourite pieces, from weekend trips and cruises to flights abroad, and an easy, inexpensive gift for a daughter, girlfriend, sister or mum.",
+    careTip:
+      "Put pieces in clean and dry, give each its own slot so they do not scratch one another, and brush the velvet lightly with a soft dry cloth to keep it fresh.",
+    amazonUrl: "https://link.amazon/B0enJ2CBX",
+    image: {
+      src: "/images/products/zprow-velvet-travel-jewelry-case-mirror/image.png",
+      alt: "Emerald green velvet mini jewelry case open to show a mirror, earring slots, ring rolls and compartments filled with jewelry, beside the closed case",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
