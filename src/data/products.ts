@@ -202,6 +202,27 @@ export const products: Product[] = [
     addedAt: "2026-12-14",
   },
   {
+    slug: "anne-klein-crystal-bangle-watch-set",
+    title: "Anne Klein Crystal Accented Bangle Watch and Bracelet Set",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "A gold-tone bangle watch with a mother-of-pearl dial and crystal bezel, paired with two matching crystal bracelets: a complete gift in one box.",
+    stylingNotes:
+      "Wear the watch with both bracelets for evenings, or let the slim bangle with its pavé charm sit alone beside the watch for the office. The 24mm case is small and refined, so it stacks easily with fine gold chains.",
+    whoFor:
+      "Someone who wears a watch as jewelry, and a dependable birthday, anniversary or Mother's Day gift from a well-known brand.",
+    careTip:
+      "The watch is splash-resistant only, so take it off before washing hands or swimming, and polish the crystals and gold tone with a dry, soft cloth.",
+    amazonUrl: "https://link.amazon/B04NEe7E9",
+    image: {
+      src: "/images/products/anne-klein-crystal-bangle-watch-set/image.png",
+      alt: "Anne Klein gold-tone bangle watch with mother-of-pearl dial beside two crystal bracelets",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "dainty-initial-pendant-necklace",
     title: "Dainty Initial Pendant Necklace",
     category: "gifts-under-100",
