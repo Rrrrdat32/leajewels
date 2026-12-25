@@ -286,6 +286,61 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "swarovski-una-angelic-bracelet",
+    title: "Swarovski Una Angelic Bracelet with Cushion Cut Crystal",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $100",
+    badge: "Editor's Pick",
+    note: "A clear round Swarovski crystal framed in sparkling pavé on a fine rhodium-plated chain, with an adjustable bolo closure and its own Swarovski box.",
+    stylingNotes:
+      "On its own it is pure, quiet sparkle for evenings and special occasions. By day, stack it with a slim silver bangle or a delicate tennis bracelet. The bolo closure adjusts from very small to roomy, so it sits exactly where you like.",
+    whoFor:
+      "Anyone who wants a recognisable name in a delicate, everyday-wearable piece, and a safe, beautifully boxed gift for birthdays, graduations or anniversaries.",
+    careTip:
+      "Take it off before washing hands, applying lotion or perfume, and store it in its box. Polish the crystal gently with a soft, dry cloth to keep it brilliant.",
+    amazonUrl: "https://link.amazon/B01VAvcIx",
+    addedAt: "2026-12-25",
+  },
+  {
+    slug: "swarovski-remix-gold-crystal-strand-bracelet",
+    title: "Swarovski Remix Collection Gold-Tone Crystal Strand Bracelet",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "Large gold-tone plated links with shimmering round white crystals set at even intervals: simple, polished and easy to wear every day.",
+    stylingNotes:
+      "The chunky link reads modern and confident. Wear it alone with a gold watch, or stack it with a slim bangle for a fuller look. It pairs beautifully with crisp white shirts and soft knits.",
+    whoFor:
+      "Someone who prefers gold tones and clean, timeless shapes, and a refined gift that will not date.",
+    careTip:
+      "Keep it away from water, lotions and perfume, store it flat in a pouch so the links do not tangle, and wipe it with a soft cloth after wearing.",
+    amazonUrl: "https://link.amazon/B05jYjYB8",
+    addedAt: "2026-12-25",
+  },
+  {
+    slug: "dainty-cz-station-choker-necklace",
+    title: "Dainty Gold Flower CZ Station Choker Necklace",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Everyday Essential",
+    note: "Tiny four-petal cubic zirconia flowers spaced along a fine gold chain, adjustable from 16 to 18 inches and made with hypoallergenic, nickel-free materials.",
+    stylingNotes:
+      "Worn at the base of the neck, the scattered sparkle is barely there and always pretty. Layer it above a longer pendant or paperclip chain, or wear it alone with an open collar or a strapless neckline.",
+    whoFor:
+      "Anyone with sensitive skin who wants a dainty, wear-every-day necklace, and a sweet gift that arrives boxed for birthdays, Christmas or Valentine's Day.",
+    careTip:
+      "Take it off before showering or swimming, store it fastened in its box to avoid tangles, and wipe the stones with a soft cloth to bring back their sparkle.",
+    amazonUrl: "https://link.amazon/B06sc0lYY",
+    image: {
+      src: "/images/products/dainty-cz-station-choker-necklace/image.png",
+      alt: "Dainty gold chain choker with small four-petal cubic zirconia flower stations worn at the neck",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "dainty-initial-pendant-necklace",
     title: "Dainty Initial Pendant Necklace",
     category: "gifts-under-100",
