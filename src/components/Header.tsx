@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { BrandLogo } from "./BrandLogo";
 import { CloseIcon, MenuIcon } from "./Icons";
-import { AMAZON_DISCLOSURE, mainNav } from "@/lib/site";
+import { mainNav } from "@/lib/site";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -16,9 +16,16 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40">
-      <div className="bg-ink px-5 py-2 text-center text-[10px] uppercase tracking-[0.25em] text-cream/70">
-        Curated jewelry & gifts <span className="mx-2 text-gold">·</span>
-        <span className="normal-case tracking-normal">{AMAZON_DISCLOSURE}</span>
+      <div className="bg-ink px-5 py-2 text-center text-xs text-cream/80">
+        This domain &amp; project is for sale.{" "}
+        <a
+          href="https://www.ofaba.com/contact"
+          target="_blank"
+          rel="noopener"
+          className="font-semibold text-gold-light underline underline-offset-2 hover:text-cream"
+        >
+          Contact us
+        </a>
       </div>
       <div className="border-b border-ink/5 bg-cream/90 backdrop-blur-md">
         <div className="mx-auto grid max-w-site grid-cols-[1fr_auto_1fr] items-center px-5 py-4 lg:px-8">
