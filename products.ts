@@ -244,6 +244,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "anne-klein-black-enamel-crystal-watch-bangle-set",
+    title: "Anne Klein Premium Crystal Accented Watch and Bangle Set",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "A glossy black dial with premium crystal markers on a gold-tone and black enamel bangle, boxed with a crystal-ringed bangle and a sculptural X-shaped cuff.",
+    stylingNotes:
+      "Wear all three for a polished evening stack: the watch, the crystal-halo bangle in the middle and the crossover cuff to finish. By day, the watch on its own reads clean and graphic. The 26mm case stays delicate on a smaller wrist.",
+    whoFor:
+      "Someone who loves a coordinated gold and black look, and an easy gift for birthdays or anniversaries, since it arrives as a complete set.",
+    careTip:
+      "Keep the set away from water and perfume, store the bangles apart so the enamel and crystals do not scratch, and wipe the dial with a soft microfiber cloth.",
+    amazonUrl: "https://link.amazon/A04T68PnG",
+    image: {
+      src: "/images/products/anne-klein-black-enamel-crystal-watch-bangle-set/image.png",
+      alt: "Anne Klein gold-tone and black enamel bangle watch with crystal markers, a crystal halo bangle and an X-shaped gold cuff",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "dainty-initial-pendant-necklace",
     title: "Dainty Initial Pendant Necklace",
     category: "gifts-under-100",
