@@ -190,6 +190,28 @@ const allProducts: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "fintie-travel-jewelry-roll-organizer",
+    title: "FINTIE Velvet Travel Jewelry Roll Organizer, 16 Zipper Pockets",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Travel Pick",
+    travel: true,
+    note: "A quilted velvet jewelry roll with 16 clear zipper pockets, four long necklace pockets with double snap straps, a satin-look lining and a rose flower closure. Rolls up compact for a suitcase, carry-on or handbag.",
+    stylingNotes:
+      "Pack it by outfit: necklaces in the long pockets with their clasps snapped, a pair of studs and a ring per small pocket, and the watch and bangle at the bottom. Because every pocket is clear, you can see the whole edit at a glance when you unroll it at the hotel, and at home it hangs flat in a drawer or wardrobe.",
+    whoFor:
+      "Frequent travellers, anyone heading to a wedding or a weekend away, and a practical, pretty gift for a bridesmaid, a new jewelry lover or a friend who always packs her favourites loose. Available in several colours.",
+    careTip:
+      "Make sure pieces are clean and dry before they go in, keep plated and silver pieces in separate pockets so they do not rub, and brush the velvet lightly with a soft dry cloth to lift dust.",
+    amazonUrl: "https://link.amazon/B0eCwgfv2",
+    image: {
+      src: "/images/products/fintie-travel-jewelry-roll-organizer/image.png",
+      alt: "Navy velvet jewelry roll organizer open to show clear zipper pockets holding necklaces, pearls, earrings, rings and watches, beside the rolled-up case",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
