@@ -120,6 +120,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "lolias-flat-back-earring-stack-set",
+    title: "LOLIAS 14K Gold Plated Flat Back Earring Stack Set, Studs, Hoops and Climbers",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "A complete ear stack in hypoallergenic 316L surgical steel with 14K gold plating: five pairs of flat back studs, two chain helix pairs, two leaf climbers, two small hoops and an ear jacket.",
+    stylingNotes:
+      "Start with the pavé huggie or plain hoop in the lobe, add a leaf climber or the five-stone crawler above it, and finish with a tiny heart or star drop in the helix. The flat screw backs sit flush, so the whole stack is comfortable enough to sleep in.",
+    whoFor:
+      "Anyone building a curated ear with several piercings who has sensitive ears, and an easy, generous gift for a teen or a friend who loves to mix and match. Also comes in silver tone.",
+    careTip:
+      "Screw the flat backs on firmly, wipe the pieces with a soft cloth after wear and keep each pair together in a small compartment box so the styles stay matched.",
+    amazonUrl: "https://link.amazon/B0fS5liab",
+    image: {
+      src: "/images/products/lolias-flat-back-earring-stack-set/image.png",
+      alt: "LOLIAS gold-tone earring set with flat back cubic zirconia studs, pavé and plain huggie hoops, leaf climbers and star drop earrings",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
