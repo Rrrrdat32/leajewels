@@ -162,6 +162,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "cde-14k-gold-infinity-birthstone-bracelet",
+    title: "CDE 14K Gold Plated Infinity Birthstone Bracelet, Double Layer",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "A double chain bracelet in 14K gold vacuum-plated 316L stainless steel, with a pavé infinity charm and two 5mm round birthstone CZ stones in a choice of all twelve months. Adjustable with a lobster clasp and extender.",
+    stylingNotes:
+      "Wear it alone with a slim watch on the other wrist so the infinity charm and the two birthstones stay the focus, or layer it with a plain gold bangle for a warmer stack. The double chain gives it more presence than a single strand without feeling heavy.",
+    whoFor:
+      "A sentimental gift for a wife, mother, sister or best friend: choose her birth month for an anniversary, birthday, Mother's Day or Christmas. Nickel-free and light enough for sensitive skin and everyday wear.",
+    careTip:
+      "Although it is made to resist water and tarnish, take it off before lotions and perfume, wipe it with a soft dry cloth and keep it in its gift box so the chains do not tangle.",
+    amazonUrl: "https://link.amazon/B0dJDoU23",
+    image: {
+      src: "/images/products/cde-14k-gold-infinity-birthstone-bracelet/image.png",
+      alt: "Gold double chain bracelet with a pavé infinity charm and two round aquamarine blue birthstone stones",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
