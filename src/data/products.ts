@@ -341,6 +341,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "swarovski-emily-tennis-bracelet",
+    title: "Swarovski Emily Rose Gold-Tone Crystal Tennis Bracelet",
+    category: "gifts-under-100",
+    secondaryCategories: ["everyday-jewelry"],
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "Graduated clear round-cut Swarovski crystals in a rose gold-tone finish, on a fine chain with an adjustable slider closure.",
+    stylingNotes:
+      "The softly graduated crystals give it a tennis-bracelet sparkle without the stiffness. Wear it alone for a romantic touch, or stack it with a rose gold watch and a slim bangle for evenings out.",
+    whoFor:
+      "Anyone who loves rose gold and a little everyday sparkle, and a timeless gift for a friend, a partner or a bridesmaid.",
+    careTip:
+      "Remove it before contact with water, lotions or perfume, store it in its box, and polish the crystals with a lint-free cloth to keep their brilliance.",
+    amazonUrl: "https://link.amazon/B04qEdWC4",
+    image: {
+      src: "/images/products/swarovski-emily-tennis-bracelet/image.png",
+      alt: "Swarovski Emily rose gold-tone bracelet with graduated clear round crystals and an adjustable slider chain",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "dainty-initial-pendant-necklace",
     title: "Dainty Initial Pendant Necklace",
     category: "gifts-under-100",
