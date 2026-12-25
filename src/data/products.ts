@@ -99,6 +99,27 @@ export const products: Product[] = [
   },
 
   {
+    slug: "flat-back-stud-earrings-cz-stack-set",
+    title: "Hypoallergenic Flat Back CZ Stud Earring Set, 7 Pairs (2-6mm)",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Everyday Essential",
+    note: "Seven pairs of 4-prong cubic zirconia studs from 2mm to 6mm on 20G flat screw backs, in nickel-free 316L surgical steel, with spare flower-shaped backs.",
+    stylingNotes:
+      "The graduated sizes are made for a curated ear: the largest stone in the first lobe, stepping down to the tiniest in the helix or tragus. The flat backs sit flush, so they are comfortable to sleep in and will not catch on hair or knitwear.",
+    whoFor:
+      "Anyone with multiple piercings or sensitive ears who wants one set that covers lobe, cartilage, helix and tragus. Comes in silver, gold, black and rose gold.",
+    careTip:
+      "Screw the backs on firmly and check them now and then. Rinse with mild soap and water, dry well and store each pair together so the sizes stay matched.",
+    amazonUrl: "https://link.amazon/B0aU5CB28",
+    image: {
+      src: "/images/products/flat-back-stud-earrings-cz-stack-set/image.png",
+      alt: "Seven pairs of silver flat back cubic zirconia stud earrings from small to large, shown stacked along an ear",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "stud-huggie-hoop-earring-stack-set",
     title: "Hypoallergenic Stud & Huggie Hoop Earring Stack Set, 10 Pairs",
     category: "everyday-jewelry",
