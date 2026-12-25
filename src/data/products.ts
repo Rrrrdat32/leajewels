@@ -13,6 +13,8 @@ export interface Product {
   /** Approximate tier only. Never show a fixed Amazon price on the site. */
   priceTier: PriceTier;
   badge?: Badge;
+  /** Shown under the "Travel Jewels" tab: secure, waterproof or sleep-in pieces. */
+  travel?: boolean;
   /** One or two sentence editorial note shown on cards. */
   note: string;
   stylingNotes: string;
@@ -95,6 +97,7 @@ const allProducts: Product[] = [
       alt: "Set of gold-plated huggie hoop earrings and flat-back stud earrings",
     },
     featured: true,
+    travel: true,
     addedAt: "2026-12-25",
   },
 
@@ -117,6 +120,7 @@ const allProducts: Product[] = [
       src: "/images/products/flat-back-stud-earrings-cz-stack-set/image.png",
       alt: "Seven pairs of silver flat back cubic zirconia stud earrings from small to large, shown stacked along an ear",
     },
+    travel: true,
     addedAt: "2026-12-25",
   },
   {
@@ -138,6 +142,7 @@ const allProducts: Product[] = [
       src: "/images/products/lolias-flat-back-earring-stack-set/image.png",
       alt: "LOLIAS gold-tone earring set with flat back cubic zirconia studs, pavé and plain huggie hoops, leaf climbers and star drop earrings",
     },
+    travel: true,
     addedAt: "2026-12-25",
   },
   {
@@ -159,6 +164,7 @@ const allProducts: Product[] = [
       src: "/images/products/gold-flat-back-stud-hoop-earring-set-14-pairs/image.png",
       alt: "Gold-tone earring set with flat back CZ, heart, butterfly, flower and star studs and four pairs of huggie hoops, shown stacked on an ear",
     },
+    travel: true,
     addedAt: "2026-12-25",
   },
   {
@@ -180,6 +186,7 @@ const allProducts: Product[] = [
       src: "/images/products/cde-14k-gold-infinity-birthstone-bracelet/image.png",
       alt: "Gold double chain bracelet with a pavé infinity charm and two round aquamarine blue birthstone stones",
     },
+    travel: true,
     addedAt: "2026-12-25",
   },
   {
@@ -201,6 +208,7 @@ const allProducts: Product[] = [
       src: "/images/products/stud-huggie-stack-set-10-pairs/image.png",
       alt: "Ten pairs of gold-tone earrings: plain and pavé huggie hoops with graduated crystal studs",
     },
+    travel: true,
     addedAt: "2026-12-25",
   },
   {
