@@ -30,7 +30,7 @@ export function Header() {
       <div className="border-b border-ink/5 bg-cream/90 backdrop-blur-md">
         <div className="mx-auto grid max-w-site grid-cols-[1fr_auto_1fr] items-center px-5 py-4 lg:px-8">
           <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
-            {mainNav.slice(0, 4).map((item) => (
+            {mainNav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -57,12 +57,6 @@ export function Header() {
           </Link>
 
           <div className="flex items-center justify-end gap-6">
-            <Link
-              href="/guides"
-              className="hidden text-xs uppercase tracking-[0.22em] text-ink/70 transition-colors hover:text-gold-dark lg:inline"
-            >
-              Guides
-            </Link>
             <Link
               href="/#edit"
               className="border border-ink/80 px-4 py-2 text-[10px] uppercase tracking-[0.25em] text-ink transition-colors hover:bg-ink hover:text-cream"
