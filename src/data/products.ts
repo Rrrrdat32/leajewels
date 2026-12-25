@@ -116,6 +116,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "dainty-gold-chain-bracelet-stack",
+    title: "Dainty 14K Gold Plated Chain Bracelet Stack, 6 Pieces",
+    category: "everyday-jewelry",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Everyday Essential",
+    note: "Six fine chains in one box: satellite, box, rope, figaro, herringbone and paperclip, plated in 14K gold and nickel-free.",
+    stylingNotes:
+      "Fine chains layer best in threes: pair the smooth herringbone with a textured rope and an open paperclip so each line stays visible. Each bracelet is 6.5 inches with a 2.5 inch extender, so the stack can sit close or loose.",
+    whoFor:
+      "Someone who prefers delicate, minimalist jewelry and likes to change their stack day to day. It arrives in a gift box, ready to give.",
+    careTip:
+      "Herringbone chains kink if folded, so store it flat or hanging, keep all six away from perfume and water, and wipe them with a soft cloth after wear.",
+    amazonUrl: "https://link.amazon/A0igw5XqV",
+    image: {
+      src: "/images/products/dainty-gold-chain-bracelet-stack/image.png",
+      alt: "Six fine gold chain bracelets: satellite, box, rope, figaro, herringbone and paperclip",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "freshwater-pearl-stud-earrings",
     title: "Freshwater Pearl Stud Earrings",
     category: "everyday-jewelry",
