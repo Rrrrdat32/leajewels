@@ -59,7 +59,7 @@ const shopEdits = [
     href: "https://link.amazon/B082C9rJP",
     art: "editorial-guides",
   },
-];
+] as const;
 
 export default function HomePage() {
   const featured = products.find((p) => p.featured);
