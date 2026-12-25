@@ -86,3 +86,5 @@ The files in the repo are placeholders. Replace them with the final artwork (tra
 ## Domains
 
 The site runs on the generated `*.vercel.app` URL for now. See **DEPLOY.md** to attach **LeaJewels.com** and to set a **301 redirect from LeaJewellery.com to LeaJewels.com** once the custom domains are connected.
+
+<!-- deploy trigger -->
