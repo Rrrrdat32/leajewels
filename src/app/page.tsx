@@ -36,7 +36,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="mx-auto grid max-w-site items-center gap-14 px-5 pb-20 pt-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8 lg:pb-28 lg:pt-8">
-          <Reveal>
+          <Reveal className="lg:-mt-20">
             <p className="text-[10px] uppercase tracking-luxe text-gold-dark">The LEA Edit · Jewelry & Gifts</p>
             <h1 className="mt-6 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-7xl">
               Fine-feeling jewelry,
@@ -68,13 +68,15 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(216,195,154,0.35)_0%,rgba(20,20,22,0)_60%)]" />
               <div className="absolute inset-5 rounded-t-full border border-gold/25" />
               <svg viewBox="0 0 200 250" className="absolute inset-0 h-full w-full text-gold" aria-hidden="true">
+                <g transform="translate(0 24)">
                 <path d="M40 40c10 70 40 110 60 110s50-40 60-110" fill="none" stroke="currentColor" strokeWidth=".8" />
                 <path d="M52 40c9 58 32 92 48 92s39-34 48-92" fill="none" stroke="currentColor" strokeWidth=".5" opacity=".5" />
                 <circle cx="100" cy="168" r="14" fill="none" stroke="currentColor" strokeWidth=".9" />
                 <path d="M100 154v-4" stroke="currentColor" strokeWidth=".9" />
                 <circle cx="100" cy="168" r="5" fill="currentColor" opacity=".35" />
+                </g>
               </svg>
-              <p className="absolute inset-x-0 bottom-10 text-center font-serif text-6xl tracking-[0.4em] pl-[0.4em] text-gold/80">LEA</p>
+              <p className="absolute inset-x-0 top-[13%] z-10 text-center font-serif text-6xl tracking-[0.4em] pl-[0.4em] text-gold/80">LEA</p>
             </div>
             {featured && (
               <Link
