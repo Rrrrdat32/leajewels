@@ -57,7 +57,10 @@ export function Footer() {
               <a href={site.group.url} target="_blank" rel="noopener noreferrer" className="text-cream/70 underline decoration-gold/40 underline-offset-4 hover:text-gold-light">
                 {site.group.domain}
               </a>{" "}
-              portfolio.
+              portfolio.{" "}
+              <a href="mailto:deals@ofaba.com" className="text-cream/70 underline decoration-gold/40 underline-offset-4 hover:text-gold-light">
+                deals@ofaba.com
+              </a>
             </p>
             <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
           </div>
