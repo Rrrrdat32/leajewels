@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
+import { CurrentYear } from "./CurrentYear";
 import { Disclosure } from "./Disclosure";
 import { categories } from "@/data/categories";
 import { guides } from "@/data/guides";
@@ -53,7 +54,7 @@ export function Footer() {
           <Disclosure tone="dark" />
           <div className="mt-6 flex flex-col gap-3 text-xs text-cream/45 sm:flex-row sm:items-center sm:justify-between">
             <p>
-              © {new Date().getFullYear()} {site.domain}. Part of the{" "}
+              © <CurrentYear /> {site.domain}. Part of the{" "}
               <a href={site.group.url} target="_blank" rel="noopener noreferrer" className="text-cream/70 underline decoration-gold/40 underline-offset-4 hover:text-gold-light">
                 {site.group.domain}
               </a>{" "}
